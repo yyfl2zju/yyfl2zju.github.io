@@ -1,21 +1,17 @@
 import React, { lazy, Suspense, useState } from "react";
 import "../css/Hero.css";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
-import { FaGoogleScholar } from "react-icons/fa6";
+import { FaBrain, FaGoogleScholar, FaRobot, FaSliders } from "react-icons/fa6";
 import { MdEmail } from "react-icons/md";
 import { RiInstagramFill } from "react-icons/ri";
-import { TbBrandOpenai } from "react-icons/tb";
-import { Bot, Camera, SlidersHorizontal, Sparkles } from "lucide-react";
 import { hero } from "../siteConfig";
 const loadResumePreview = () => import("./ResumePreview");
 const ResumePreview = lazy(loadResumePreview);
 
 const descriptionIcons = {
-  openai: TbBrandOpenai,
-  sparkles: Sparkles,
-  camera: Camera,
-  sliders: SlidersHorizontal,
-  bot: Bot,
+  sparkles: FaBrain,
+  sliders: FaSliders,
+  bot: FaRobot,
 };
 
 const socialIcons = {

@@ -1,5 +1,5 @@
 import React from "react";
-import { Quote } from "lucide-react";
+import { FaQuoteLeft } from "react-icons/fa";
 import "../css/About.css";
 import { about } from "../siteConfig";
 
@@ -27,7 +27,7 @@ export default function About() {
             : <React.Fragment key={segmentIndex}>{segment.text}</React.Fragment>)}
           {paragraphIndex < about.paragraphs.length - 1 && <><br /><br /></>}
         </React.Fragment>)}
-        <InfoCallout icon={Quote} footer={about.quote.author} variant="quote">
+        <InfoCallout icon={FaQuoteLeft} footer={about.quote.author} variant="quote">
           {about.quote.text}
         </InfoCallout>
       </div>
