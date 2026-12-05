@@ -19,6 +19,7 @@ function InfoCallout({ icon, label, children, footer, variant = "default" }) {
 export default function About() {
   return (
     <section className="about" id="about">
+      <div className="card-title">About Me</div>
       <div className="intro-text">
         {about.paragraphs.map((paragraph, paragraphIndex) => <React.Fragment key={paragraphIndex}>
           {paragraph.map((segment, segmentIndex) => segment.strong

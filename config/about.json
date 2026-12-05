@@ -2,7 +2,7 @@
   "paragraphs": [
     [
       { "text": "Hi, I'm " },
-      { "text": "Jin Wang (王锦)", "strong": true },
+      { "text": "Jin Wang", "strong": true },
       { "text": ", a graduate student working on " },
       { "text": "multimodal large language models (MLLMs), post-training, and GUI agents", "strong": true },
       { "text": ". I'm interested in how models perceive, reason, and act—and in building them to be more reliable, efficient, and interpretable. I am advised by " },

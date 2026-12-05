@@ -11,6 +11,10 @@
     /* hyphens: auto; */
 }
 
+.about > .card-title {
+    margin: 0 0 0.6rem;
+}
+
 .callout {
     position: relative;
     display: grid;
