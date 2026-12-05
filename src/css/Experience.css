@@ -86,7 +86,7 @@
     place-items: center;
     box-sizing: border-box;
     color: var(--theme-text-color);
-    font-family: "Inter", "Helvetica Neue", sans-serif;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
     font-size: 0.67rem;
     font-style: normal;
     font-weight: 700;

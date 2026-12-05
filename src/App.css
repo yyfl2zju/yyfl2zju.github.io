@@ -1,12 +1,12 @@
 /* ======== Global ======== */
 body {
   margin: 0;
-  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-family: "Newsreader Variable", Georgia, "Times New Roman", serif;
   background-color: #ffffff;
   color: #242424;
   line-height: 1.6;
   scroll-behavior: smooth;
-  font-size: 0.9rem;
+  font-size: 0.95rem;
 }
 html, body {
   overflow-x: hidden;

@@ -10,7 +10,7 @@
   -webkit-backdrop-filter: blur(28px) saturate(135%);
   backdrop-filter: blur(28px) saturate(135%);
   box-shadow: 0 28px 100px #191b3033, inset 0 1px 0 #ffffffcc; overflow: hidden; text-align: left;
-  font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 .research-preview[open] { display: flex; flex-direction: column; }
 .research-preview::backdrop { background: #25283738; }
@@ -68,7 +68,7 @@
 .study-authors { flex: 1 1 280px; min-width: 0; font-size: 14px; line-height: 1.6; color: #555c6a; margin: 0; }
 .study-authors strong { color: var(--theme-text-color); font-weight: 600; }
 .study-resources { display: flex; flex: 0 0 auto; gap: 12px; align-items: center; margin-left: auto; }
-.study-resources :is(a,button) { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; min-height: 36px; padding: 5px 0; border: 0; border-radius: 0; background: transparent; color: var(--theme-text-color); font: 400 13px/1.4 "Inter", "Helvetica Neue", Arial, sans-serif; }
+.study-resources :is(a,button) { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; min-height: 36px; padding: 5px 0; border: 0; border-radius: 0; background: transparent; color: var(--theme-text-color); font: 400 13px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; }
 .study-resources :is(a,button):hover { background: transparent; text-decoration: underline; text-underline-offset: 5px; }
 .study-content { min-width: 0; padding: 0 40px; }
 .study-figure { margin: 4px 0 32px; padding: 0; background: transparent; }

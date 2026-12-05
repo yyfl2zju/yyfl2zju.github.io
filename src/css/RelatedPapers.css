@@ -27,7 +27,7 @@
 .related-updated { margin: 12px 0 0; line-height: 1.6; }
 .related-placeholder { height: 134px; background: #ffffff25; border: 1px solid #aeb5d520; border-radius: 12px; }
 /* Two-column glass cards scoped to the reading window, not Daily Papers. */
-.research-preview .related-heading h3 { font: 600 11px/1.5 "Inter", Arial, sans-serif; letter-spacing: .13em; color: var(--theme-text-color); }
+.research-preview .related-heading h3 { font: 600 11px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: .13em; color: var(--theme-text-color); }
 /* Images share the card's translucent surface rather than adding a panel. */
 .research-preview .related-cover { width: 36%; max-width: 120px; height: 90px; background: transparent; }
 .research-preview .related-figure { filter: url(#study-remove-white); }
