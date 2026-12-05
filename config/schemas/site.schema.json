@@ -41,9 +41,9 @@
     "segments": { "type": "array", "items": { "$ref": "#/$defs/segment" } },
     "hero": {
       "type": "object", "additionalProperties": false,
-      "required": ["name", "title", "profileImage", "brandLogo", "descriptions", "primaryLinks", "socialLinks"],
+      "required": ["name", "profileImage", "brandLogo", "descriptions", "primaryLinks", "socialLinks"],
       "properties": {
-        "name": { "$ref": "#/$defs/text" }, "title": { "$ref": "#/$defs/text" },
+        "name": { "$ref": "#/$defs/text" },
         "profileImage": { "$ref": "#/$defs/asset" }, "brandLogo": { "$ref": "#/$defs/asset" },
         "descriptions": { "type": "array", "items": {
           "type": "object", "additionalProperties": false, "required": ["icon", "text"],

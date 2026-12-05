@@ -1,18 +1,12 @@
 import React, { lazy, Suspense, useState } from "react";
 import "../css/Hero.css";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
-import { FaBrain, FaGoogleScholar, FaRobot, FaSliders } from "react-icons/fa6";
+import { FaGoogleScholar } from "react-icons/fa6";
 import { MdEmail } from "react-icons/md";
 import { RiInstagramFill } from "react-icons/ri";
 import { hero } from "../siteConfig";
 const loadResumePreview = () => import("./ResumePreview");
 const ResumePreview = lazy(loadResumePreview);
-
-const descriptionIcons = {
-  sparkles: FaBrain,
-  sliders: FaSliders,
-  bot: FaRobot,
-};
 
 const socialIcons = {
   email: MdEmail,
@@ -28,12 +22,9 @@ export default function Hero() {
     <div className="hero-grid"><div className="hero-left">
       <img src={hero.profileImage} alt={hero.name} className="profile-pic" draggable={false} fetchPriority="high" />
       <div className="hero-meta">
-        <div className="meta-name">{hero.name}</div><div>{hero.title}</div>
+        <div className="meta-name">{hero.name}</div>
         <div className="meta-description">
-          {hero.descriptions.map((item) => {
-            const Icon = descriptionIcons[item.icon];
-            return <div className="meta-description-row" key={item.text}>{Icon && <Icon aria-hidden="true" />}<span>{item.text}</span></div>;
-          })}
+          {hero.descriptions.map((item) => <div className="meta-description-row" key={item.text}><span>{item.text}</span></div>)}
         </div>
         <div className="meta-link">
           {hero.primaryLinks.map((link) => <a className="meta-linkitem" href={link.url} target="_blank" rel="noreferrer" key={link.label}
