@@ -1,4 +1,4 @@
-# Jin Wang · Academic Homepage
+# Academic Homepage
 
 Personal academic homepage of **Jin Wang** — a graduate student working on multimodal large language models (MLLMs), post-training, and GUI agents, supervised by Prof. Yangyang Guo in the Colab group at Beijing University of Aeronautics and Astronautics (BUAA).
 
