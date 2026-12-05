@@ -13,10 +13,6 @@
       {
         "label": "Ancient Mural Dating:",
         "text": "Co-first author of CDSF-Net for fine-grained dating of ancient murals; designed the cross-scale, degradation-adaptive semantic fusion network and constructed the Mural5376 dataset."
-      },
-      {
-        "label": "Survey:",
-        "text": "Co-first author of “Agentic Visual Generation: A Survey,” leading the video, training, and evaluation chapters."
       }
     ]
   }
