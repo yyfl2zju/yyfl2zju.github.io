@@ -1,0 +1,18 @@
+[
+  {
+    "title": "CHIME-Bench: Image-Centric Multimodal Information Extraction for Humanities Publications",
+    "image": "assets/projects/chime.jpg",
+    "meta": "Multimodal Benchmark",
+    "text": "A benchmark for extracting structured, traceable information from humanities publications, where figures, captions, and body-text evidence are separated by complex layouts. Introduces the ICMCU representation and a human-in-the-loop annotation pipeline (30 publications, 5,508 pages, 6,239 verified ICMCUs) with two-level component/end-to-end evaluation. Page-level joint reasoning reaches 58.64% end-to-end ICMCU F1 (+28.16 pts over direct PDF-VLM).",
+    "action": "github",
+    "link": "https://github.com/yyfl2zju/CHIME-Bench"
+  },
+  {
+    "title": "CDSF-Net: Fine-Grained Dating of Ancient Murals",
+    "image": "assets/publications/cdsf.jpg",
+    "meta": "Cultural Heritage",
+    "text": "A cross-scale, degradation-adaptive semantic fusion network for ancient mural dating. Handles confusable adjacent dynasties, non-uniform degradation, and long-tail distributions, reaching 88.97% top-1 accuracy, 98.39% top-3 accuracy, and 0.8899 macro-F1.",
+    "action": "github",
+    "link": "https://github.com/yyfl2zju/CDSF-Net"
+  }
+]

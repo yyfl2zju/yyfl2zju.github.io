@@ -1,0 +1,17 @@
+{
+  "enabled": true,
+  "items": [
+    {
+      "title": "First Prize, Beijing University Mathematics Competition",
+      "organization": "Provincial"
+    },
+    {
+      "title": "Third Prize (National), China Robot Competition & RoboCup World Cup",
+      "organization": "National"
+    },
+    {
+      "title": "Xiaomi Scholarship",
+      "organization": "Xiaomi Corporation"
+    }
+  ]
+}

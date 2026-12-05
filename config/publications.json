@@ -1,0 +1,35 @@
+[
+  {
+    "id": "mural-dating-cdsf",
+    "image": "assets/publications/cdsf.jpg",
+    "title": "Fine-Grained Dating of Ancient Murals with Degradation Adaptation and Forgetting-Aware Long-Tail Learning",
+    "abstract": "Ancient mural dating suffers from confusable adjacent dynasties, non-uniform image degradation, and long-tailed class distributions. We propose CDSF-Net, a cross-scale and degradation-adaptive semantic fusion network that refines cross-scale features, adapts to non-uniform degradation, and applies forgetting-aware dynamic reweighting for long-tail learning. CDSF-Net achieves 88.97% top-1 accuracy, 98.39% top-3 accuracy, and 0.8899 macro-F1. We also construct Mural5376, a mural dating dataset built through automatic document layout parsing and image-text pairing.",
+    "authors": [
+      { "text": "Jin Wang", "strong": true },
+      { "text": ", et al." }
+    ],
+    "authorTag": { "label": "Co-first Author", "type": "cofirst" },
+    "venue": "npj Heritage Science",
+    "ccf": "JCR Q1",
+    "venueType": "journal",
+    "tags": ["Fine-Grained Classification", "Degradation Adaptation", "Long-Tail Learning", "Cultural Heritage"],
+    "link": "https://github.com/yyfl2zju/CDSF-Net",
+    "citation": "J. Wang et al., “Fine-Grained Dating of Ancient Murals with Degradation Adaptation and Forgetting-Aware Long-Tail Learning,” npj Heritage Science, 2026."
+  },
+  {
+    "id": "agentic-visual-generation-survey",
+    "image": "assets/publications/survey.jpg",
+    "title": "Agentic Visual Generation: A Survey",
+    "abstract": "We systematically define the closed-loop visual creation paradigm and propose an L1–L5 autonomy ladder with a six-dimension framework covering planning, memory, tools, perception, action, and cross-task self-evolution, spanning images, video, 3D/CAD, documents, and UI/Web. The survey also traces how video agents evolve from scripting and storyboarding to temporal feedback, local repair, and skill evolution.",
+    "authors": [
+      { "text": "Jin Wang", "strong": true },
+      { "text": ", et al." }
+    ],
+    "authorTag": { "label": "Co-first Author", "type": "cofirst" },
+    "venue": "Preprints.org",
+    "venueType": "preprint",
+    "tags": ["Agentic Visual Generation", "Survey", "Video Generation", "Multimodal Agents"],
+    "link": "https://www.preprints.org/manuscript/202609.0173/v1",
+    "citation": "J. Wang et al., “Agentic Visual Generation: A Survey,” Preprints.org, 2026."
+  }
+]

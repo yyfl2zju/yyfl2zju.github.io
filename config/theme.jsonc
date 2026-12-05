@@ -1,0 +1,15 @@
+{
+  /* Theme palette. Keep these values coordinated when creating a new theme. */
+  "--theme-color": "#C15056", /* Primary theme color for navigation indicators, accent lines, and decorations. */
+  "--theme-text-color": "var(--theme-color)", /* Theme text color for headings, links, and emphasized text. */
+  "--theme-color-hover": "#9E3B41", /* General hover color for themed elements. */
+  "--theme-color-soft": "#D98F93", /* Soft theme color for icons, venue tags, and secondary accents. */
+  "--theme-color-pale": "#EDCCCD", /* Pale theme color for timelines, dates, and subtle borders. */
+  "--theme-color-border": "#D9A9AB", /* Interactive theme border used for hover and focus states. */
+  "--theme-color-surface": "#FAF0EF", /* Light theme surface for tags and supporting information. */
+  "--theme-color-surface-soft": "#FDF6F5", /* Softer theme surface for year labels and hover states. */
+  "--theme-color-surface-strong": "#F5E2E1", /* Stronger theme surface for project category labels. */
+  "--theme-color-translucent": "rgba(193, 80, 86, 0.2)", /* Translucent theme color for light borders and overlays. */
+  "--theme-action-color": "#C15056", /* Background color for primary action buttons. */
+  "--theme-action-hover": "#9E3B41" /* Hover background color for primary action buttons. */
+}

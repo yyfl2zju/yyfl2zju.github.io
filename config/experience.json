@@ -1,0 +1,23 @@
+[
+  {
+    "organization": "Minzu University of China",
+    "logo": "assets/muc.png",
+    "period": "2023 — Present",
+    "location": "Beijing, China",
+    "role": "Undergraduate Researcher",
+    "details": [
+      {
+        "label": "CHIME-Bench:",
+        "text": "Built a benchmark for image-centric multimodal information extraction from humanities publications, including a human-in-the-loop annotation pipeline (30 publications, 5,508 pages, 6,239 verified ICMCUs) and two-level component/end-to-end evaluation; page-level joint reasoning reaches 58.64% end-to-end ICMCU F1."
+      },
+      {
+        "label": "Ancient Mural Dating:",
+        "text": "Co-first author of CDSF-Net for fine-grained dating of ancient murals; designed the cross-scale, degradation-adaptive semantic fusion network and constructed the Mural5376 dataset."
+      },
+      {
+        "label": "Survey:",
+        "text": "Co-first author of “Agentic Visual Generation: A Survey,” leading the video, training, and evaluation chapters."
+      }
+    ]
+  }
+]

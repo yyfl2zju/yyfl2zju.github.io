@@ -1,0 +1,43 @@
+{
+  "name": "Jin Wang (王锦)",
+  "title": "Graduate Student · Multimodal LLMs & GUI Agents",
+  "profileImage": "assets/profile.jpg",
+  "brandLogo": "assets/logo.png",
+  "descriptions": [
+    {
+      "icon": "sparkles",
+      "text": "Multimodal Large Language Models"
+    },
+    {
+      "icon": "sliders",
+      "text": "Post-training · SFT & RL"
+    },
+    {
+      "icon": "bot",
+      "text": "GUI Agents"
+    }
+  ],
+  "primaryLinks": [
+    {
+      "label": "Resume",
+      "asset": "assets/CV.pdf",
+      "preview": "pdf"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/yyfl2zju"
+    }
+  ],
+  "socialLinks": [
+    {
+      "label": "Email",
+      "icon": "email",
+      "url": "mailto:19707197765@163.com"
+    },
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/yyfl2zju"
+    }
+  ]
+}
