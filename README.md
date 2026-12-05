@@ -1,6 +1,6 @@
 # Academic Homepage
 
-Personal academic homepage of **Jin Wang** — a graduate student working on multimodal large language models (MLLMs), post-training, and GUI agents, supervised by Prof. Yangyang Guo in the Colab group at Beijing University of Aeronautics and Astronautics (BUAA).
+Personal academic homepage 
 
 Built with **React 19 + Vite 7**, derived from the open-source [anleeno-academic](https://github.com/Anleeno/anleeno-academic) template.
 
